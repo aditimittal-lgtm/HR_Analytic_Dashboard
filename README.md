@@ -1,12 +1,12 @@
-1. HR Analytics Dashboard
+**1. HR Analytics Dashboard**
 
 The **HR Analytics Dashboard** is an interactive Power BI solution designed to help organizations monitor workforce trends, employee demographics, and key HR metrics. The dashboard provides insights into employee distribution, attrition patterns, and workforce performance, enabling data-driven HR decision-making.
 
-2. Purpose
+**2. Purpose**
 
 This dashboard was created to transform raw HR data into meaningful business insights. It allows HR professionals and managers to analyze employee information, identify workforce trends, and make informed decisions regarding employee retention and organizational growth.
 
-3. Tech Stack
+**3. Tech Stack**
 
 The dashboard was built using the following technologies:
 
@@ -16,7 +16,7 @@ The dashboard was built using the following technologies:
 * Microsoft Excel / CSV Dataset – Data source and storage
 * GitHub – Project hosting and portfolio showcase
 
-4. Data Source
+**4. Data Source**
 
 The dataset used for this project contains employee-related information, including:
 
@@ -33,7 +33,7 @@ The dataset used for this project contains employee-related information, includi
 
 The data is structured in tabular format, where each row represents an employee record and each column represents a specific HR attribute.
 
-5. Dashboard Features
+**5. Dashboard Features**
 
 1) Executive KPI Summary
 
@@ -87,5 +87,5 @@ Users can dynamically explore data through slicers and filters, allowing analysi
 
 Includes a matrix/table view for deeper analysis and comparison of employee records across different HR dimensions.
 
-6. Screenshot / Demos
+**6. Screenshot / Demos**
 ![Dashboard preview](https://github.com/aditimittal-lgtm/HR_Analytic_Dashboard/blob/main/HR_Analytic-Dashboard.jpeg)
